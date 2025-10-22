@@ -1,5 +1,5 @@
-# Privacy-Policy-Spectra-Tag!
-The official Privacy Policy page for Spectra Tag!
+# Privacy-Policy-Waffle-Tag!
+The official Privacy Policy page for Waffle Tag!
 # Privacy Policy
 
 **Effective Date:** July 27, 2025
@@ -55,5 +55,5 @@ If you have any questions, reach out at:
 
 ---
 
-**Game Name**: Gold Tagggers  
+**Game Name**: Waffle Tag  
 **Developer**: Gold Organization Tags
