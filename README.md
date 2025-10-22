@@ -56,4 +56,4 @@ If you have any questions, reach out at:
 ---
 
 **Game Name**: Waffle Tag  
-**Developer**: Gold Organization Tags
+**Developer**: Waffle Organization
