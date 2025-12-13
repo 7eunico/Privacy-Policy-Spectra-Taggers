@@ -1,5 +1,5 @@
-# Privacy-Policy-Waffle-Tag!
-The official Privacy Policy page for Waffle Tag!
+# Privacy-Policy-Spectra-Tag!
+The official Privacy Policy page for Spectra Tag!
 # Privacy Policy
 
 **Effective Date:** July 27, 2025
@@ -10,8 +10,8 @@ This Privacy Policy describes how user information is handled in our game.
 
 Our game uses third-party services:
 
-- **Photon Engine** – for multiplayer networking
-- **PlayFab** – for player data storage and game services
+- **Photon Engine** – for multiplayer networking for Spectra Tag!
+- **PlayFab** – for player data storage and game services for Spectra Tag!
 
 These services may collect the following:
 
@@ -55,5 +55,5 @@ If you have any questions, reach out at:
 
 ---
 
-**Game Name**: Waffle Tag  
-**Developer**: Waffle Organization
+**Game Name**: Spectra Tag!  
+**Developer**: Spectra Tag Organization
