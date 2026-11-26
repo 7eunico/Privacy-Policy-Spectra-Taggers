@@ -1,5 +1,5 @@
-# Privacy-Policy-Spectra-Tag!
-The official Privacy Policy page for Spectra Tag!
+# Privacy-Policy-Spectra-Taggers
+The official Privacy Policy page for Spectra Taggers
 # Privacy Policy
 
 **Effective Date:** July 27, 2025
@@ -10,8 +10,8 @@ This Privacy Policy describes how user information is handled in our game.
 
 Our game uses third-party services:
 
-- **Photon Engine** – for multiplayer networking for Spectra Tag!
-- **PlayFab** – for player data storage and game services for Spectra Tag!
+- **Photon Engine** – for multiplayer networking for Spectra Taggers
+- **PlayFab** – for player data storage and game services for Spectra Taggers
 
 These services may collect the following:
 
